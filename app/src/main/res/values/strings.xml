@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MadiTrade</string>
+    <string name="channel_signals_name">Sinyal Trading</string>
+    <string name="channel_signals_desc">Notifikasi sinyal baru dari mesin strategi MadiTrade</string>
+    <string name="channel_monitor_name">Pemantauan Pasar</string>
+    <string name="channel_monitor_desc">Layanan latar belakang pemantauan WebSocket dan kuota data</string>
+    <string name="disclaimer_title">Pemberitahuan Risiko &amp; Transparansi</string>
+    <string name="disclaimer_body">MadiTrade adalah alat analisis teknis deterministik berbasis aturan — BUKAN nasihat keuangan atau layanan pengelola dana. Skor sinyal adalah checklist aturan teknis, bukan probabilitas keuntungan. Tidak ada eksekusi order otomatis kecuali melalui akun MT5 (MetaAPI) atas keputusan Anda sendiri. Selalu uji strategi pada mode demo terlebih dahulu.</string>
+    <string name="demo_banner_text">MODE DEMO — Data simulasi lokal aktif. Matikan dari Pengaturan dengan konfirmasi 2 langkah.</string>
+    <string name="mt5_warning">Eksekusi order hanya lewat MetaAPI atas keputusan Anda sendiri. MadiTrade TIDAK bertanggung jawab atas kerugian.</string>
+    <string name="multi_key_warning">Gunakan hanya kunci milik Anda sendiri. Sebagian penyedia melarang banyak akun untuk menghindari batas — periksa ketentuan masing-masing.</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="offline_banner">Offline — menampilkan data cache lokal</string>
+</resources>

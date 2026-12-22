@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="terminal_bg">#FF06070A</color>
+    <color name="terminal_surface">#FF0B0D11</color>
+    <color name="terminal_amber">#FFFFB000</color>
+    <color name="terminal_amber_hi">#FFFFC93C</color>
+    <color name="terminal_text">#FFE8E2D4</color>
+</resources>
