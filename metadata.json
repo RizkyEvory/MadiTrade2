@@ -2,5 +2,5 @@
   "name": "MadiTrade",
   "description": "Terminal trading & analisis kuantitatif deterministik multi-strategi dengan chart Compose native, SMC, 7 strategi, kalender ekonomi, makro AS, dan panel MT5.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE"]
 }
